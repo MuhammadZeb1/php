@@ -1,14 +1,18 @@
 <?php
 
-$num = 234; 
 
-$result = match ($num) {
-    1 =>"one",
-    2 =>"two",
-    234 =>"two hundred thirty-four",
-    default =>"not found"
-};
 
-   echo $result;
+for ($i = 1;$i <= 10; $i++) { 
+    echo $i . "<br>"; 
+}
+
+while ($i <= 20) { 
+    echo $i . "<br>"; 
+    $i++; 
+}
+do { 
+    echo $i . "<br>"; 
+    $i++; 
+} while ($i <= 30);
 
 ?>
