@@ -2,17 +2,15 @@
 
 
 
-for ($i = 1;$i <= 10; $i++) { 
-    echo $i . "<br>"; 
+$arr = [1, 2, 3, 4, 5];
+
+
+for ($i = 0; $i < count($arr); $i++) {
+    echo $arr[$i] . "\n";
 }
 
-while ($i <= 20) { 
-    echo $i . "<br>"; 
-    $i++; 
+foreach ($arr as $value ){
+    echo $value . "\n";
 }
-do { 
-    echo $i . "<br>"; 
-    $i++; 
-} while ($i <= 30);
 
 ?>
