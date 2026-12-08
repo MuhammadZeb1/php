@@ -1,7 +1,7 @@
 <?php
 include './config.php';
 
-$form2 = $_GET['submit2'] ?? null;
+$form2 = $_POST['submit2'] ?? null;
 
 if (isset($form2)) {
     $name = trim($_POST['name'] ?? '');
